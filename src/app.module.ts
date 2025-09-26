@@ -7,9 +7,10 @@ import { ProfesorModule } from './profesor/profesor.module';
 import { PrismaModule } from './prisma/prisma.module';
 import { MarcasModule } from './marcas/marcas.module';
 import { ProductosModule } from './productos/productos.module';
+import { InventarioModule } from './inventario/inventario.module';
 
 @Module({
-  imports: [CarsModule, EstudianteModule, AdministradorModule, ProfesorModule, PrismaModule, MarcasModule, ProductosModule],
+  imports: [CarsModule, EstudianteModule, AdministradorModule, ProfesorModule, PrismaModule, MarcasModule, ProductosModule, InventarioModule],
   controllers: [AppController],
   providers: [],
 })

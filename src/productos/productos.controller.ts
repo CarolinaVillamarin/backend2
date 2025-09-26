@@ -8,8 +8,8 @@ export class ProductosController {
   constructor(private readonly productosService: ProductosService) {}
 
   @Post()
-  create(@Body() createProductoDto: CreateProductoDto) {
-    return this.productosService.create(createProductoDto);
+  create(@Body() ProductoDto: CreateProductoDto) {
+    return this.productosService.create(ProductoDto);
   }
 
   @Get()
